@@ -6,10 +6,11 @@ const {CheckoutPage} = require('../PageObjects/CheckoutPage')
 const logger = require('../utils/logger')
 import 'dotenv/config'
 
-test ("TC-01 - E2E test using Page Object Model", async ({page}) =>{
+test("TC-01 - E2E test using Page Object Model", async ({page}) =>{
     const loginpage = new LoginPage(page)
     
     await loginpage.goTo()
+    //await page.pause()
     logger.info("Navigated to sauce demo application")
     await loginpage.enterusername(process.env.user_Name)
     logger.info("Entered UserName")
@@ -46,4 +47,11 @@ test ("TC-01 - E2E test using Page Object Model", async ({page}) =>{
     await page.waitForTimeout(3000)
 
 })
+
+/*test("web handling", async({page}) =>{
+    await page.goto("https://www.w3schools.com/html/html_tables.asp")
+    const  row =  page.locator("//tbody/tr[1]/th[3]").count
+    await page.locator("//tbody/tr[1]/th[i]")
+    console.log(row)
+})*/
 

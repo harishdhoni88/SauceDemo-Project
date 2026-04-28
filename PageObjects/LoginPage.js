@@ -10,13 +10,14 @@ class LoginPage {
     async goTo(){
       await this.page.goto(process.env.Base_URL)
    }
-    async ValidLogin(){
+    /*async ValidLogin(){
       await this.usernamefield.fill(username)   
       await this.passwordfeild.fill(password)
       await this.loginbutton.click()
-   }
+   } */
     async enterusername(username){
         await this.usernamefield.fill(username) 
+        //await this.page.screenshot({path :"D://NammaQA//Saucedemo//tests//Screenshots//dummy.png"})
     }
     async enterpassword(password){
         await this.passwordfeild.fill(password)

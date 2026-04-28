@@ -166,3 +166,436 @@
 2026-01-05 16:20:49 [INFO]: Entered the PostalCode
 2026-01-05 16:20:50 [INFO]: Clicked on continue button
 2026-01-05 16:20:50 [INFO]: Checkout done after clickin on finish
+2026-01-10 10:43:39 [INFO]: Navigated to sauce demo application
+2026-01-10 10:43:39 [INFO]: Entered UserName
+2026-01-10 10:43:39 [INFO]: Entered Password
+2026-01-10 10:43:39 [INFO]: Clicked on the add to cart for product
+2026-01-10 10:43:40 [INFO]: clicked on the shopping cartbadge
+2026-01-10 10:43:40 [INFO]: The total number of cart items are :1
+2026-01-10 10:43:40 [INFO]: Clicked on checkout of an product
+2026-01-10 10:43:40 [INFO]: Entered the FirstName
+2026-01-10 10:43:40 [INFO]: Entered the LastName
+2026-01-10 10:43:40 [INFO]: Entered the PostalCode
+2026-01-10 10:43:40 [INFO]: Clicked on continue button
+2026-01-10 10:43:40 [INFO]: Checkout done after clickin on finish
+2026-01-29 18:35:18 [INFO]: Navigated to sauce demo application
+2026-01-29 18:35:45 [INFO]: Navigated to sauce demo application
+2026-01-29 18:35:45 [INFO]: Entered UserName
+2026-01-29 18:35:45 [INFO]: Entered Password
+2026-01-29 18:35:46 [INFO]: Clicked on the add to cart for product
+2026-01-29 18:35:46 [INFO]: clicked on the shopping cartbadge
+2026-01-29 18:35:46 [INFO]: The total number of cart items are :1
+2026-01-29 18:35:46 [INFO]: Clicked on checkout of an product
+2026-01-29 18:35:46 [INFO]: Entered the FirstName
+2026-01-29 18:35:46 [INFO]: Entered the LastName
+2026-01-29 18:35:46 [INFO]: Entered the PostalCode
+2026-01-29 18:35:46 [INFO]: Clicked on continue button
+2026-01-29 18:35:46 [INFO]: Checkout done after clickin on finish
+2026-01-29 18:37:05 [INFO]: Navigated to sauce demo application
+2026-01-29 18:37:05 [INFO]: Entered UserName
+2026-01-29 18:37:05 [INFO]: Entered Password
+2026-01-29 18:37:05 [INFO]: Clicked on the add to cart for product
+2026-01-29 18:37:05 [INFO]: clicked on the shopping cartbadge
+2026-01-29 18:37:05 [INFO]: The total number of cart items are :1
+2026-01-29 18:37:06 [INFO]: Clicked on checkout of an product
+2026-01-29 18:37:06 [INFO]: Entered the FirstName
+2026-01-29 18:37:06 [INFO]: Entered the LastName
+2026-01-29 18:37:06 [INFO]: Entered the PostalCode
+2026-01-29 18:37:06 [INFO]: Clicked on continue button
+2026-01-29 18:37:06 [INFO]: Checkout done after clickin on finish
+2026-01-30 18:25:20 [INFO]: Navigated to sauce demo application
+2026-01-30 18:25:20 [INFO]: Entered UserName
+2026-01-30 18:25:20 [INFO]: Entered Password
+2026-01-30 18:25:20 [INFO]: Clicked on the add to cart for product
+2026-01-30 18:25:20 [INFO]: clicked on the shopping cartbadge
+2026-01-30 18:25:20 [INFO]: The total number of cart items are :1
+2026-01-30 18:25:21 [INFO]: Clicked on checkout of an product
+2026-01-30 18:25:21 [INFO]: Entered the FirstName
+2026-01-30 18:25:21 [INFO]: Entered the LastName
+2026-01-30 18:25:21 [INFO]: Entered the PostalCode
+2026-01-30 18:25:21 [INFO]: Clicked on continue button
+2026-01-30 18:25:21 [INFO]: Checkout done after clickin on finish
+2026-01-30 19:39:08 [INFO]: Navigated to sauce demo application
+2026-01-30 19:39:08 [INFO]: Entered UserName
+2026-01-30 19:39:08 [INFO]: Entered Password
+2026-01-30 19:39:08 [INFO]: Clicked on the add to cart for product
+2026-01-30 19:39:08 [INFO]: clicked on the shopping cartbadge
+2026-01-30 19:39:08 [INFO]: The total number of cart items are :1
+2026-01-30 19:39:08 [INFO]: Clicked on checkout of an product
+2026-01-30 19:39:08 [INFO]: Entered the FirstName
+2026-01-30 19:39:08 [INFO]: Entered the LastName
+2026-01-30 19:39:08 [INFO]: Entered the PostalCode
+2026-01-30 19:39:08 [INFO]: Clicked on continue button
+2026-01-30 19:39:09 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:10:48 [INFO]: Navigated to sauce demo application
+2026-01-30 21:10:49 [INFO]: Entered UserName
+2026-01-30 21:10:49 [INFO]: Entered Password
+2026-01-30 21:10:49 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:10:50 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:10:50 [INFO]: The total number of cart items are :1
+2026-01-30 21:10:50 [INFO]: Clicked on checkout of an product
+2026-01-30 21:10:50 [INFO]: Entered the FirstName
+2026-01-30 21:10:50 [INFO]: Entered the LastName
+2026-01-30 21:10:50 [INFO]: Entered the PostalCode
+2026-01-30 21:10:50 [INFO]: Clicked on continue button
+2026-01-30 21:10:50 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:11:19 [INFO]: Navigated to sauce demo application
+2026-01-30 21:11:19 [INFO]: Entered UserName
+2026-01-30 21:11:19 [INFO]: Entered Password
+2026-01-30 21:11:20 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:11:20 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:11:20 [INFO]: The total number of cart items are :1
+2026-01-30 21:11:21 [INFO]: Clicked on checkout of an product
+2026-01-30 21:11:21 [INFO]: Entered the FirstName
+2026-01-30 21:11:21 [INFO]: Entered the LastName
+2026-01-30 21:11:21 [INFO]: Entered the PostalCode
+2026-01-30 21:11:21 [INFO]: Clicked on continue button
+2026-01-30 21:11:22 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:12:03 [INFO]: Navigated to sauce demo application
+2026-01-30 21:12:03 [INFO]: Entered UserName
+2026-01-30 21:12:03 [INFO]: Entered Password
+2026-01-30 21:12:04 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:12:04 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:12:04 [INFO]: The total number of cart items are :1
+2026-01-30 21:12:04 [INFO]: Clicked on checkout of an product
+2026-01-30 21:12:04 [INFO]: Entered the FirstName
+2026-01-30 21:12:04 [INFO]: Entered the LastName
+2026-01-30 21:12:04 [INFO]: Entered the PostalCode
+2026-01-30 21:12:04 [INFO]: Clicked on continue button
+2026-01-30 21:12:04 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:14:19 [INFO]: Navigated to sauce demo application
+2026-01-30 21:14:19 [INFO]: Entered UserName
+2026-01-30 21:14:19 [INFO]: Entered Password
+2026-01-30 21:14:19 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:14:19 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:14:19 [INFO]: The total number of cart items are :1
+2026-01-30 21:14:19 [INFO]: Clicked on checkout of an product
+2026-01-30 21:14:19 [INFO]: Entered the FirstName
+2026-01-30 21:14:19 [INFO]: Entered the LastName
+2026-01-30 21:14:20 [INFO]: Entered the PostalCode
+2026-01-30 21:14:20 [INFO]: Clicked on continue button
+2026-01-30 21:14:20 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:16:21 [INFO]: Navigated to sauce demo application
+2026-01-30 21:16:22 [INFO]: Entered UserName
+2026-01-30 21:16:22 [INFO]: Entered Password
+2026-01-30 21:16:22 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:16:22 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:16:22 [INFO]: The total number of cart items are :1
+2026-01-30 21:16:22 [INFO]: Clicked on checkout of an product
+2026-01-30 21:16:22 [INFO]: Entered the FirstName
+2026-01-30 21:16:22 [INFO]: Entered the LastName
+2026-01-30 21:16:22 [INFO]: Entered the PostalCode
+2026-01-30 21:16:23 [INFO]: Clicked on continue button
+2026-01-30 21:16:23 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:17:50 [INFO]: Navigated to sauce demo application
+2026-01-30 21:17:51 [INFO]: Entered UserName
+2026-01-30 21:17:51 [INFO]: Entered Password
+2026-01-30 21:17:51 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:17:51 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:17:51 [INFO]: The total number of cart items are :1
+2026-01-30 21:17:51 [INFO]: Clicked on checkout of an product
+2026-01-30 21:17:51 [INFO]: Entered the FirstName
+2026-01-30 21:17:51 [INFO]: Entered the LastName
+2026-01-30 21:17:51 [INFO]: Entered the PostalCode
+2026-01-30 21:17:52 [INFO]: Clicked on continue button
+2026-01-30 21:17:52 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:20:51 [INFO]: Navigated to sauce demo application
+2026-01-30 21:20:51 [INFO]: Entered UserName
+2026-01-30 21:20:51 [INFO]: Entered Password
+2026-01-30 21:20:51 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:20:52 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:20:52 [INFO]: The total number of cart items are :1
+2026-01-30 21:20:52 [INFO]: Clicked on checkout of an product
+2026-01-30 21:20:52 [INFO]: Entered the FirstName
+2026-01-30 21:20:52 [INFO]: Entered the LastName
+2026-01-30 21:20:52 [INFO]: Entered the PostalCode
+2026-01-30 21:20:52 [INFO]: Clicked on continue button
+2026-01-30 21:20:52 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:22:25 [INFO]: Navigated to sauce demo application
+2026-01-30 21:22:25 [INFO]: Entered UserName
+2026-01-30 21:22:25 [INFO]: Entered Password
+2026-01-30 21:22:25 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:22:25 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:22:25 [INFO]: The total number of cart items are :1
+2026-01-30 21:22:26 [INFO]: Clicked on checkout of an product
+2026-01-30 21:22:26 [INFO]: Entered the FirstName
+2026-01-30 21:22:26 [INFO]: Entered the LastName
+2026-01-30 21:22:26 [INFO]: Entered the PostalCode
+2026-01-30 21:22:26 [INFO]: Clicked on continue button
+2026-01-30 21:22:26 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:30:55 [INFO]: Navigated to sauce demo application
+2026-01-30 21:30:55 [INFO]: Entered UserName
+2026-01-30 21:30:55 [INFO]: Entered Password
+2026-01-30 21:30:55 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:30:56 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:30:56 [INFO]: The total number of cart items are :1
+2026-01-30 21:30:56 [INFO]: Clicked on checkout of an product
+2026-01-30 21:30:56 [INFO]: Entered the FirstName
+2026-01-30 21:30:56 [INFO]: Entered the LastName
+2026-01-30 21:30:56 [INFO]: Entered the PostalCode
+2026-01-30 21:30:56 [INFO]: Clicked on continue button
+2026-01-30 21:30:56 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:41:22 [INFO]: Navigated to sauce demo application
+2026-01-30 21:41:22 [INFO]: Entered UserName
+2026-01-30 21:41:22 [INFO]: Entered Password
+2026-01-30 21:41:22 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:41:22 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:41:22 [INFO]: The total number of cart items are :1
+2026-01-30 21:41:22 [INFO]: Clicked on checkout of an product
+2026-01-30 21:41:23 [INFO]: Entered the FirstName
+2026-01-30 21:41:23 [INFO]: Entered the LastName
+2026-01-30 21:41:23 [INFO]: Entered the PostalCode
+2026-01-30 21:41:23 [INFO]: Clicked on continue button
+2026-01-30 21:41:23 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:47:10 [INFO]: Navigated to sauce demo application
+2026-01-30 21:47:10 [INFO]: Entered UserName
+2026-01-30 21:47:10 [INFO]: Entered Password
+2026-01-30 21:47:10 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:47:10 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:47:10 [INFO]: The total number of cart items are :1
+2026-01-30 21:47:10 [INFO]: Clicked on checkout of an product
+2026-01-30 21:47:10 [INFO]: Entered the FirstName
+2026-01-30 21:47:10 [INFO]: Entered the LastName
+2026-01-30 21:47:10 [INFO]: Entered the PostalCode
+2026-01-30 21:47:10 [INFO]: Clicked on continue button
+2026-01-30 21:47:10 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:47:39 [INFO]: Navigated to sauce demo application
+2026-01-30 21:47:39 [INFO]: Entered UserName
+2026-01-30 21:47:39 [INFO]: Entered Password
+2026-01-30 21:47:39 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:47:39 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:47:39 [INFO]: The total number of cart items are :1
+2026-01-30 21:47:39 [INFO]: Clicked on checkout of an product
+2026-01-30 21:47:39 [INFO]: Entered the FirstName
+2026-01-30 21:47:39 [INFO]: Entered the LastName
+2026-01-30 21:47:39 [INFO]: Entered the PostalCode
+2026-01-30 21:47:39 [INFO]: Clicked on continue button
+2026-01-30 21:47:39 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:48:10 [INFO]: Navigated to sauce demo application
+2026-01-30 21:48:10 [INFO]: Entered UserName
+2026-01-30 21:48:10 [INFO]: Entered Password
+2026-01-30 21:48:11 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:48:11 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:48:11 [INFO]: The total number of cart items are :1
+2026-01-30 21:48:11 [INFO]: Clicked on checkout of an product
+2026-01-30 21:48:11 [INFO]: Entered the FirstName
+2026-01-30 21:48:11 [INFO]: Entered the LastName
+2026-01-30 21:48:11 [INFO]: Entered the PostalCode
+2026-01-30 21:48:11 [INFO]: Clicked on continue button
+2026-01-30 21:48:11 [INFO]: Checkout done after clickin on finish
+2026-01-30 21:51:22 [INFO]: Navigated to sauce demo application
+2026-01-30 21:51:23 [INFO]: Entered UserName
+2026-01-30 21:51:23 [INFO]: Entered Password
+2026-01-30 21:51:23 [INFO]: Clicked on the add to cart for product
+2026-01-30 21:51:23 [INFO]: clicked on the shopping cartbadge
+2026-01-30 21:51:23 [INFO]: The total number of cart items are :1
+2026-01-30 21:51:23 [INFO]: Clicked on checkout of an product
+2026-01-30 21:51:23 [INFO]: Entered the FirstName
+2026-01-30 21:51:23 [INFO]: Entered the LastName
+2026-01-30 21:51:23 [INFO]: Entered the PostalCode
+2026-01-30 21:51:23 [INFO]: Clicked on continue button
+2026-01-30 21:51:23 [INFO]: Checkout done after clickin on finish
+2026-01-30 23:48:35 [INFO]: Navigated to sauce demo application
+2026-01-30 23:48:35 [INFO]: Entered UserName
+2026-01-30 23:48:35 [INFO]: Entered Password
+2026-01-30 23:48:36 [INFO]: Clicked on the add to cart for product
+2026-01-30 23:48:36 [INFO]: clicked on the shopping cartbadge
+2026-01-30 23:48:36 [INFO]: The total number of cart items are :1
+2026-01-30 23:48:36 [INFO]: Clicked on checkout of an product
+2026-01-30 23:48:36 [INFO]: Entered the FirstName
+2026-01-30 23:48:36 [INFO]: Entered the LastName
+2026-01-30 23:48:36 [INFO]: Entered the PostalCode
+2026-01-30 23:48:36 [INFO]: Clicked on continue button
+2026-01-30 23:48:36 [INFO]: Checkout done after clickin on finish
+2026-01-30 23:52:39 [INFO]: Navigated to sauce demo application
+2026-01-30 23:52:39 [INFO]: Entered UserName
+2026-01-30 23:52:39 [INFO]: Entered Password
+2026-01-30 23:52:41 [INFO]: Clicked on the add to cart for product
+2026-01-30 23:52:42 [INFO]: clicked on the shopping cartbadge
+2026-01-30 23:52:42 [INFO]: The total number of cart items are :1
+2026-01-30 23:52:42 [INFO]: Clicked on checkout of an product
+2026-01-30 23:52:42 [INFO]: Entered the FirstName
+2026-01-30 23:52:42 [INFO]: Entered the LastName
+2026-01-30 23:52:43 [INFO]: Entered the PostalCode
+2026-01-30 23:52:43 [INFO]: Clicked on continue button
+2026-01-30 23:52:44 [INFO]: Checkout done after clickin on finish
+2026-01-30 23:56:22 [INFO]: Navigated to sauce demo application
+2026-01-30 23:56:22 [INFO]: Entered UserName
+2026-01-30 23:56:22 [INFO]: Entered Password
+2026-01-30 23:56:23 [INFO]: Clicked on the add to cart for product
+2026-01-30 23:56:23 [INFO]: clicked on the shopping cartbadge
+2026-01-30 23:56:23 [INFO]: The total number of cart items are :1
+2026-01-30 23:56:23 [INFO]: Clicked on checkout of an product
+2026-01-30 23:56:23 [INFO]: Entered the FirstName
+2026-01-30 23:56:23 [INFO]: Entered the LastName
+2026-01-30 23:56:23 [INFO]: Entered the PostalCode
+2026-01-30 23:56:24 [INFO]: Clicked on continue button
+2026-01-30 23:56:24 [INFO]: Checkout done after clickin on finish
+2026-01-30 23:58:28 [INFO]: Navigated to sauce demo application
+2026-01-30 23:58:28 [INFO]: Entered UserName
+2026-01-30 23:58:29 [INFO]: Entered Password
+2026-01-30 23:59:06 [INFO]: Navigated to sauce demo application
+2026-01-30 23:59:06 [INFO]: Entered UserName
+2026-01-30 23:59:06 [INFO]: Entered Password
+2026-01-30 23:59:45 [INFO]: Navigated to sauce demo application
+2026-01-30 23:59:45 [INFO]: Entered UserName
+2026-01-30 23:59:45 [INFO]: Entered Password
+2026-01-31 00:04:01 [INFO]: Navigated to sauce demo application
+2026-01-31 00:04:01 [INFO]: Entered UserName
+2026-01-31 00:04:01 [INFO]: Entered Password
+2026-01-31 00:04:02 [INFO]: Clicked on the add to cart for product
+2026-01-31 00:04:02 [INFO]: clicked on the shopping cartbadge
+2026-01-31 00:04:02 [INFO]: The total number of cart items are :1
+2026-01-31 00:04:02 [INFO]: Clicked on checkout of an product
+2026-01-31 00:04:03 [INFO]: Entered the FirstName
+2026-01-31 00:04:03 [INFO]: Entered the LastName
+2026-01-31 00:04:03 [INFO]: Entered the PostalCode
+2026-01-31 00:04:03 [INFO]: Clicked on continue button
+2026-01-31 00:04:03 [INFO]: Checkout done after clickin on finish
+2026-01-31 00:07:19 [INFO]: Navigated to sauce demo application
+2026-01-31 00:07:20 [INFO]: Entered UserName
+2026-01-31 00:07:20 [INFO]: Entered Password
+2026-01-31 00:07:20 [INFO]: Clicked on the add to cart for product
+2026-01-31 00:07:21 [INFO]: clicked on the shopping cartbadge
+2026-01-31 00:07:21 [INFO]: The total number of cart items are :1
+2026-01-31 00:07:21 [INFO]: Clicked on checkout of an product
+2026-01-31 00:07:21 [INFO]: Entered the FirstName
+2026-01-31 00:07:21 [INFO]: Entered the LastName
+2026-01-31 00:07:22 [INFO]: Entered the PostalCode
+2026-01-31 00:07:22 [INFO]: Clicked on continue button
+2026-01-31 00:07:22 [INFO]: Checkout done after clickin on finish
+2026-01-31 00:07:54 [INFO]: Navigated to sauce demo application
+2026-01-31 00:07:54 [INFO]: Entered UserName
+2026-01-31 00:07:54 [INFO]: Entered Password
+2026-01-31 00:07:55 [INFO]: Clicked on the add to cart for product
+2026-01-31 00:07:55 [INFO]: clicked on the shopping cartbadge
+2026-01-31 00:07:55 [INFO]: The total number of cart items are :1
+2026-01-31 00:07:55 [INFO]: Clicked on checkout of an product
+2026-01-31 00:07:56 [INFO]: Entered the FirstName
+2026-01-31 00:07:56 [INFO]: Entered the LastName
+2026-01-31 00:07:56 [INFO]: Entered the PostalCode
+2026-01-31 00:07:56 [INFO]: Clicked on continue button
+2026-01-31 00:07:56 [INFO]: Checkout done after clickin on finish
+2026-01-31 00:11:01 [INFO]: Navigated to sauce demo application
+2026-01-31 00:11:01 [INFO]: Entered UserName
+2026-01-31 00:11:02 [INFO]: Entered Password
+2026-01-31 00:11:02 [INFO]: Clicked on the add to cart for product
+2026-01-31 00:11:03 [INFO]: clicked on the shopping cartbadge
+2026-01-31 00:11:03 [INFO]: The total number of cart items are :1
+2026-01-31 00:11:03 [INFO]: Clicked on checkout of an product
+2026-01-31 00:11:03 [INFO]: Entered the FirstName
+2026-01-31 00:11:03 [INFO]: Entered the LastName
+2026-01-31 00:11:03 [INFO]: Entered the PostalCode
+2026-01-31 00:11:04 [INFO]: Clicked on continue button
+2026-01-31 00:11:04 [INFO]: Checkout done after clickin on finish
+2026-01-31 00:15:56 [INFO]: Navigated to sauce demo application
+2026-01-31 00:15:56 [INFO]: Entered UserName
+2026-01-31 00:15:56 [INFO]: Entered Password
+2026-01-31 00:15:57 [INFO]: Clicked on the add to cart for product
+2026-01-31 00:15:57 [INFO]: clicked on the shopping cartbadge
+2026-01-31 00:15:57 [INFO]: The total number of cart items are :1
+2026-01-31 00:15:57 [INFO]: Clicked on checkout of an product
+2026-01-31 00:15:58 [INFO]: Entered the FirstName
+2026-01-31 00:15:58 [INFO]: Entered the LastName
+2026-01-31 00:15:58 [INFO]: Entered the PostalCode
+2026-01-31 00:15:58 [INFO]: Clicked on continue button
+2026-01-31 00:15:58 [INFO]: Checkout done after clickin on finish
+2026-01-31 00:18:05 [INFO]: Navigated to sauce demo application
+2026-01-31 00:18:05 [INFO]: Entered UserName
+2026-01-31 00:18:05 [INFO]: Entered Password
+2026-01-31 00:18:06 [INFO]: Clicked on the add to cart for product
+2026-01-31 00:18:06 [INFO]: clicked on the shopping cartbadge
+2026-01-31 00:18:06 [INFO]: The total number of cart items are :1
+2026-01-31 00:18:07 [INFO]: Clicked on checkout of an product
+2026-01-31 00:18:07 [INFO]: Entered the FirstName
+2026-01-31 00:18:07 [INFO]: Entered the LastName
+2026-01-31 00:18:07 [INFO]: Entered the PostalCode
+2026-01-31 00:18:07 [INFO]: Clicked on continue button
+2026-01-31 00:18:07 [INFO]: Checkout done after clickin on finish
+2026-01-31 00:22:46 [INFO]: Navigated to sauce demo application
+2026-01-31 00:22:47 [INFO]: Entered UserName
+2026-01-31 00:22:47 [INFO]: Entered Password
+2026-01-31 00:22:48 [INFO]: Clicked on the add to cart for product
+2026-01-31 00:22:48 [INFO]: clicked on the shopping cartbadge
+2026-01-31 00:22:48 [INFO]: The total number of cart items are :1
+2026-01-31 00:22:49 [INFO]: Clicked on checkout of an product
+2026-01-31 00:22:49 [INFO]: Entered the FirstName
+2026-01-31 00:22:49 [INFO]: Entered the LastName
+2026-01-31 00:22:49 [INFO]: Entered the PostalCode
+2026-01-31 00:22:49 [INFO]: Clicked on continue button
+2026-01-31 00:22:49 [INFO]: Checkout done after clickin on finish
+2026-01-31 00:34:20 [INFO]: Test started
+2026-01-31 00:34:23 [INFO]: Navigated to application
+2026-01-31 00:34:25 [WARN]: This is a sample warning
+2026-01-31 00:34:59 [INFO]: Test started
+2026-01-31 00:35:04 [INFO]: Navigated to application
+2026-01-31 00:35:06 [WARN]: This is a sample warning
+2026-01-31 00:35:44 [INFO]: Test started
+2026-01-31 00:35:49 [INFO]: Navigated to application
+2026-01-31 00:35:51 [WARN]: This is a sample warning
+2026-01-31 09:37:46 [INFO]: Navigated to sauce demo application
+2026-01-31 09:37:47 [INFO]: Entered UserName
+2026-01-31 09:37:47 [INFO]: Entered Password
+2026-01-31 09:37:47 [INFO]: Clicked on the add to cart for product
+2026-01-31 09:37:48 [INFO]: clicked on the shopping cartbadge
+2026-01-31 09:37:48 [INFO]: The total number of cart items are :1
+2026-01-31 09:37:48 [INFO]: Clicked on checkout of an product
+2026-01-31 09:37:48 [INFO]: Entered the FirstName
+2026-01-31 09:37:48 [INFO]: Entered the LastName
+2026-01-31 09:37:48 [INFO]: Entered the PostalCode
+2026-01-31 09:37:49 [INFO]: Clicked on continue button
+2026-01-31 09:37:49 [INFO]: Checkout done after clickin on finish
+2026-01-31 09:39:59 [INFO]: Navigated to sauce demo application
+2026-01-31 09:40:00 [INFO]: Entered UserName
+2026-01-31 09:40:00 [INFO]: Entered Password
+2026-01-31 09:40:00 [INFO]: Clicked on the add to cart for product
+2026-01-31 09:40:01 [INFO]: clicked on the shopping cartbadge
+2026-01-31 09:40:01 [INFO]: The total number of cart items are :1
+2026-01-31 09:40:01 [INFO]: Clicked on checkout of an product
+2026-01-31 09:40:01 [INFO]: Entered the FirstName
+2026-01-31 09:40:02 [INFO]: Entered the LastName
+2026-01-31 09:40:02 [INFO]: Entered the PostalCode
+2026-01-31 09:40:02 [INFO]: Clicked on continue button
+2026-01-31 09:40:02 [INFO]: Checkout done after clickin on finish
+2026-01-31 09:42:06 [INFO]: Navigated to sauce demo application
+2026-01-31 09:42:06 [INFO]: Entered UserName
+2026-01-31 09:42:06 [INFO]: Entered Password
+2026-01-31 09:42:43 [INFO]: Navigated to sauce demo application
+2026-01-31 09:42:44 [INFO]: Entered UserName
+2026-01-31 09:42:44 [INFO]: Entered Password
+2026-01-31 20:07:08 [INFO]: Navigated to sauce demo application
+2026-01-31 20:07:08 [INFO]: Entered UserName
+2026-01-31 20:07:08 [INFO]: Entered Password
+2026-01-31 20:07:08 [INFO]: Clicked on the add to cart for product
+2026-01-31 20:07:09 [INFO]: clicked on the shopping cartbadge
+2026-01-31 20:07:09 [INFO]: The total number of cart items are :1
+2026-01-31 20:07:09 [INFO]: Clicked on checkout of an product
+2026-01-31 20:07:09 [INFO]: Entered the FirstName
+2026-01-31 20:07:09 [INFO]: Entered the LastName
+2026-01-31 20:07:09 [INFO]: Entered the PostalCode
+2026-01-31 20:07:09 [INFO]: Clicked on continue button
+2026-01-31 20:07:09 [INFO]: Checkout done after clickin on finish
+2026-02-06 15:56:34 [INFO]: Navigated to sauce demo application
+2026-02-06 15:56:34 [INFO]: Entered UserName
+2026-02-06 15:56:34 [INFO]: Entered Password
+2026-02-06 15:56:35 [INFO]: Clicked on the add to cart for product
+2026-02-06 15:56:35 [INFO]: clicked on the shopping cartbadge
+2026-02-06 15:56:35 [INFO]: The total number of cart items are :1
+2026-02-06 15:56:35 [INFO]: Clicked on checkout of an product
+2026-02-06 15:56:35 [INFO]: Entered the FirstName
+2026-02-06 15:56:35 [INFO]: Entered the LastName
+2026-02-06 15:56:35 [INFO]: Entered the PostalCode
+2026-02-06 15:56:35 [INFO]: Clicked on continue button
+2026-02-06 15:56:35 [INFO]: Checkout done after clickin on finish
+2026-02-18 14:58:09 [INFO]: Navigated to sauce demo application
+2026-02-18 14:58:10 [INFO]: Entered UserName
+2026-02-18 14:58:11 [INFO]: Entered Password
+2026-02-18 14:58:12 [INFO]: Clicked on the add to cart for product
+2026-02-18 14:58:13 [INFO]: clicked on the shopping cartbadge
+2026-02-18 14:58:13 [INFO]: The total number of cart items are :1
+2026-02-18 14:58:14 [INFO]: Clicked on checkout of an product
+2026-02-18 14:58:15 [INFO]: Entered the FirstName
+2026-02-18 14:58:16 [INFO]: Entered the LastName
+2026-02-18 14:58:16 [INFO]: Entered the PostalCode
+2026-02-18 14:58:17 [INFO]: Clicked on continue button
+2026-02-18 14:58:19 [INFO]: Checkout done after clickin on finish

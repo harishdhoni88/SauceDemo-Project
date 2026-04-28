@@ -3,21 +3,20 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "playwright test",
+    "start": "echo Application started"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@playwright/test": "^1.57.0",
     "@types/node": "^24.10.2"
   },
   "dependencies": {
+    "@playwright/test": "^1.58.0",
     "dotenv": "^17.2.3",
-    "winston": "^3.19.0"   
-  },
-  "scripts": {
-    "test": "playwright test",
-    "start": "echo Application started"
+    "winston": "^3.19.0"
   }
 }

@@ -1,0 +1,12 @@
+{ 
+   "ValidUser" : {
+        "Username" : "standard_user",
+        "Password" : "secret_sauce"
+   },
+   "ProblemUser":{
+        "Username" : "standard_user1111",
+        "Password" : "secret_sauce1111"
+
+   }
+
+}
